@@ -1,0 +1,109 @@
+.services {
+  padding: var(--section-gap) 0;
+  border-bottom: 1px solid var(--color-border-subtle);
+}
+
+.services__header {
+  max-width: var(--max-width-text);
+  margin-bottom: var(--space-5);
+}
+
+.services__title {
+  font-size: clamp(28px, 3vw, var(--text-headline));
+  letter-spacing: -0.015em;
+  margin-top: var(--space-1);
+  margin-bottom: var(--space-1);
+}
+
+.services__subtitle {
+  font-size: var(--text-body);
+  color: var(--color-text-secondary);
+  line-height: 1.8;
+}
+
+/* Grid — overlapping borders trick */
+.services__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.service-card {
+  padding: var(--space-3);
+  border: 1px solid var(--color-border-subtle);
+  margin-top: -1px;
+  margin-left: -1px;
+  position: relative;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.service-card:hover {
+  background-color: var(--color-surface);
+  border-color: var(--color-border-medium);
+  z-index: 1;
+}
+
+/* Top row: icon + arrow */
+.service-card__top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: var(--space-2);
+}
+
+.service-card__icon {
+  color: var(--color-primary);
+}
+
+/* Arrow — hidden, slides in on hover */
+.service-card__arrow {
+  color: var(--color-primary);
+  opacity: 0;
+  transform: translate(-4px, 4px);
+  transition: opacity 0.3s ease, transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  flex-shrink: 0;
+}
+
+.service-card:hover .service-card__arrow {
+  opacity: 1;
+  transform: translate(0, 0);
+}
+
+.service-card__title {
+  font-family: var(--font-display);
+  font-size: var(--text-subhead);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin-bottom: var(--space-1);
+  color: var(--color-text);
+  transition: color 0.2s ease;
+}
+
+.service-card:hover .service-card__title {
+  color: var(--color-primary);
+}
+
+.service-card__desc {
+  font-size: var(--text-body-small);
+  line-height: 1.75;
+  color: var(--color-text-secondary);
+}
+
+@media (max-width: 640px) {
+  .services {
+    padding: var(--section-gap-mobile) 0;
+  }
+
+  .services__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .service-card {
+    margin-left: 0;
+  }
+}
+
+@media (min-width: 641px) and (max-width: 1024px) {
+  .services {
+    padding: var(--section-gap-tablet) 0;
+  }
+}

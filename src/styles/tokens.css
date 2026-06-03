@@ -1,0 +1,61 @@
+:root {
+  /* Brand */
+  --color-primary: #78716C;
+  --color-primary-hover: #57534E;
+  --color-primary-active: #44403C;
+  --color-secondary: #A8A29E;
+  --color-tertiary: #1C1917;
+
+  /* Surfaces */
+  --color-bg: #FAFAF9;
+  --color-surface: #F5F5F4;
+  --color-surface-raised: #EFEDEB;
+
+  /* Content */
+  --color-text: #1C1917;
+  --color-text-secondary: #57534E;
+  --color-text-tertiary: #A8A29E;
+
+  /* Borders */
+  --color-border-subtle: #E7E5E4;
+  --color-border-medium: #D6D3D1;
+  --color-border-strong: #A8A29E;
+
+  /* Semantic */
+  --color-success: #65A30D;
+  --color-warning: #CA8A04;
+  --color-error: #DC2626;
+
+  /* Typography */
+  --font-display: 'Libre Baskerville', Georgia, 'Times New Roman', serif;
+  --font-body: 'Inter', -apple-system, 'Segoe UI', Helvetica, sans-serif;
+
+  /* Type scale */
+  --text-display: 40px;
+  --text-headline: 30px;
+  --text-subhead: 22px;
+  --text-body-large: 20px;
+  --text-body: 17px;
+  --text-body-small: 15px;
+  --text-caption: 13px;
+  --text-overline: 11px;
+
+  /* Spacing (12px base) */
+  --space-1: 12px;
+  --space-2: 24px;
+  --space-3: 36px;
+  --space-4: 48px;
+  --space-5: 60px;
+  --space-6: 72px;
+  --space-7: 96px;
+  --space-8: 120px;
+
+  /* Section spacing */
+  --section-gap: 120px;
+  --section-gap-tablet: 84px;
+  --section-gap-mobile: 60px;
+
+  /* Layout */
+  --max-width: 1200px;
+  --max-width-text: 680px;
+}
