@@ -3,7 +3,8 @@
     "allow": [
       "PowerShell(cd \"c:\\\\Users\\\\Korisnik\\\\Desktop\\\\dinamicanSport\"; Start-Process powershell -ArgumentList \"-NoProfile -Command `\"cd 'c:\\\\Users\\\\Korisnik\\\\Desktop\\\\dinamicanSport'; npm run dev`\"\"; Start-Sleep -Seconds 3; Write-Host \"Dev server started\")",
       "PowerShell(Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser)",
-      "WebFetch(domain:www.vektora.studio)"
+      "WebFetch(domain:www.vektora.studio)",
+      "Bash(git --version)"
     ]
   }
 }
