@@ -34,7 +34,8 @@ export default function Navbar() {
     <nav className={`navbar${scrolled ? ' navbar--scrolled' : ''}`}>
       <div className="container navbar__inner">
         <Link to="/" className="navbar__logo" onClick={() => setMenuOpen(false)}>
-          Dinamičan Sport
+          <img src="/logo.png" alt="Dinamičan Ured" className="navbar__logo-img" />
+          <span className="navbar__logo-text">Dinamičan Ured</span>
         </Link>
 
         <ul className={`navbar__links${menuOpen ? ' navbar__links--open' : ''}`}>

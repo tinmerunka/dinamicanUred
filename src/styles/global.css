@@ -125,14 +125,14 @@ input, textarea {
 .hero-enter {
   opacity: 0;
   transform: translateY(18px);
-  animation: heroFadeUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  animation: heroFadeUp 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
 
-.hero-enter-delay-1 { animation-delay: 0.05s; }
-.hero-enter-delay-2 { animation-delay: 0.18s; }
-.hero-enter-delay-3 { animation-delay: 0.32s; }
-.hero-enter-delay-4 { animation-delay: 0.46s; }
-.hero-enter-delay-5 { animation-delay: 0.62s; }
+.hero-enter-delay-1 { animation-delay: 0.3s;  }
+.hero-enter-delay-2 { animation-delay: 0.5s;  }
+.hero-enter-delay-3 { animation-delay: 0.7s;  }
+.hero-enter-delay-4 { animation-delay: 0.9s;  }
+.hero-enter-delay-5 { animation-delay: 1.1s;  }
 
 @keyframes heroFadeUp {
   to { opacity: 1; transform: translateY(0); }

@@ -47,10 +47,6 @@ export default function Hero() {
         </div>
       </div>
 
-      <div className="hero__scroll-hint hero-enter hero-enter-delay-5">
-        <span className="hero__scroll-line" />
-        <span className="hero__scroll-label">scroll</span>
-      </div>
     </section>
   )
 }

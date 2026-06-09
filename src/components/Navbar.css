@@ -17,10 +17,21 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  height: 64px;
+  height: 90px;
 }
 
 .navbar__logo {
+  display: flex;
+  align-items: center;
+}
+
+.navbar__logo-img {
+  height: 80px;
+  width: auto;
+  display: block;
+}
+
+.navbar__logo-text {
   font-family: var(--font-body);
   font-size: var(--text-body);
   font-weight: 700;
@@ -28,8 +39,10 @@
   letter-spacing: -0.01em;
 }
 
-.navbar__logo:hover {
-  color: var(--color-primary);
+.navbar__logo:hover .navbar__logo-img,
+.navbar__logo:hover .navbar__logo-text {
+  opacity: 0.75;
+  transition: opacity 0.2s ease;
 }
 
 .navbar__links {
@@ -115,7 +128,7 @@
   .navbar__links {
     display: none;
     position: absolute;
-    top: 64px;
+    top: 90px;
     left: 0;
     right: 0;
     flex-direction: column;
