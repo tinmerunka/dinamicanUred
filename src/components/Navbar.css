@@ -4,44 +4,50 @@
   left: 0;
   right: 0;
   z-index: 100;
-  background-color: var(--color-bg);
+  background-color: transparent;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease,
+              backdrop-filter 0.3s ease, border-color 0.3s ease;
   border-bottom: 1px solid transparent;
-  transition: border-color 0.2s ease;
 }
 
 .navbar--scrolled {
+  background-color: rgba(255, 255, 255, 0.8);
+  backdrop-filter: saturate(180%) blur(16px);
+  -webkit-backdrop-filter: saturate(180%) blur(16px);
   border-bottom-color: var(--color-border-subtle);
+  box-shadow: var(--shadow-sm);
 }
 
 .navbar__inner {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  height: 90px;
+  height: 84px;
 }
 
 .navbar__logo {
   display: flex;
   align-items: center;
+  gap: 10px;
 }
 
 .navbar__logo-img {
-  height: 80px;
+  height: 64px;
   width: auto;
   display: block;
 }
 
 .navbar__logo-text {
-  font-family: var(--font-body);
-  font-size: var(--text-body);
+  font-family: var(--font-display);
+  font-size: var(--text-subhead);
   font-weight: 700;
-  color: var(--color-text);
-  letter-spacing: -0.01em;
+  letter-spacing: -0.02em;
+  color: var(--color-ink);
 }
 
 .navbar__logo:hover .navbar__logo-img,
 .navbar__logo:hover .navbar__logo-text {
-  opacity: 0.75;
+  opacity: 0.8;
   transition: opacity 0.2s ease;
 }
 
@@ -57,7 +63,7 @@
   font-weight: 500;
   color: var(--color-text-secondary);
   position: relative;
-  padding-bottom: 2px;
+  padding-bottom: 4px;
   transition: color 0.2s ease;
 }
 
@@ -68,15 +74,16 @@
   bottom: 0;
   left: 0;
   width: 100%;
-  height: 1px;
-  background-color: var(--color-text);
+  height: 2px;
+  border-radius: 2px;
+  background: var(--gradient-accent);
   transform: scaleX(0);
   transform-origin: left center;
-  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: transform 0.35s var(--ease-out);
 }
 
 .navbar__links a:hover {
-  color: var(--color-text);
+  color: var(--color-ink);
 }
 
 .navbar__links a:hover::after {
@@ -84,7 +91,7 @@
 }
 
 .navbar__link--active {
-  color: var(--color-text) !important;
+  color: var(--color-ink) !important;
 }
 
 .navbar__link--active::after {
@@ -96,7 +103,8 @@
   display: none;
   flex-direction: column;
   gap: 5px;
-  padding: 4px;
+  padding: 8px;
+  border-radius: var(--radius-sm);
   background: none;
   border: none;
 }
@@ -104,19 +112,20 @@
 .navbar__burger span {
   display: block;
   width: 22px;
-  height: 1.5px;
-  background-color: var(--color-text);
+  height: 2px;
+  border-radius: 2px;
+  background-color: var(--color-ink);
   transition: transform 0.2s ease, opacity 0.2s ease;
 }
 
 .navbar__burger--open span:nth-child(1) {
-  transform: translateY(6.5px) rotate(45deg);
+  transform: translateY(7px) rotate(45deg);
 }
 .navbar__burger--open span:nth-child(2) {
   opacity: 0;
 }
 .navbar__burger--open span:nth-child(3) {
-  transform: translateY(-6.5px) rotate(-45deg);
+  transform: translateY(-7px) rotate(-45deg);
 }
 
 /* Mobile */
@@ -128,13 +137,18 @@
   .navbar__links {
     display: none;
     position: absolute;
-    top: 90px;
-    left: 0;
-    right: 0;
+    top: 84px;
+    left: var(--space-1);
+    right: var(--space-1);
     flex-direction: column;
     gap: 0;
-    background-color: var(--color-bg);
-    border-bottom: 1px solid var(--color-border-subtle);
+    padding: 8px;
+    background-color: rgba(255, 255, 255, 0.95);
+    backdrop-filter: saturate(180%) blur(16px);
+    -webkit-backdrop-filter: saturate(180%) blur(16px);
+    border: 1px solid var(--color-border-subtle);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-lg);
   }
 
   .navbar__links--open {
@@ -143,12 +157,20 @@
 
   .navbar__links li {
     width: 100%;
-    border-top: 1px solid var(--color-border-subtle);
   }
 
   .navbar__links a {
     display: block;
-    padding: var(--space-1) var(--space-2);
+    padding: 14px 16px;
+    border-radius: var(--radius-md);
     font-size: var(--text-body);
+  }
+
+  .navbar__links a::after {
+    display: none;
+  }
+
+  .navbar__links a:hover {
+    background-color: var(--color-surface);
   }
 }

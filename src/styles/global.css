@@ -21,7 +21,7 @@ html {
 body {
   font-family: var(--font-body);
   font-size: var(--text-body);
-  line-height: 1.8;
+  line-height: 1.7;
   color: var(--color-text);
   background-color: var(--color-bg);
   -webkit-font-smoothing: antialiased;
@@ -32,7 +32,8 @@ body {
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-display);
   font-weight: 700;
-  line-height: 1.3;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
   color: var(--color-text);
 }
 
@@ -61,6 +62,11 @@ input, textarea {
   font-family: var(--font-body);
 }
 
+::selection {
+  background-color: rgba(37, 99, 235, 0.18);
+  color: var(--color-ink);
+}
+
 .container {
   width: 100%;
   max-width: var(--max-width);
@@ -68,13 +74,26 @@ input, textarea {
   padding: 0 var(--space-2);
 }
 
+/* ─── Eyebrow / overline ────────────────────────────────────────── */
+
 .overline {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
   font-family: var(--font-body);
   font-size: var(--text-overline);
   font-weight: 600;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--color-text-secondary);
+  color: var(--color-primary);
+}
+
+.overline::before {
+  content: '';
+  width: 20px;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--gradient-accent);
 }
 
 /* ─── Scroll-triggered reveal ───────────────────────────────────── */
@@ -82,8 +101,8 @@ input, textarea {
 .reveal {
   opacity: 0;
   transform: translateY(32px);
-  transition: opacity 0.9s cubic-bezier(0.16, 1, 0.3, 1),
-              transform 0.9s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: opacity 0.9s var(--ease-out),
+              transform 0.9s var(--ease-out);
 }
 
 .reveal.is-visible {
@@ -101,14 +120,15 @@ input, textarea {
 .line-wrap {
   display: block;
   overflow: hidden;
-  padding-bottom: 0.08em;
+  padding-bottom: 0.4em;
+  margin-bottom: -0.3em;
 }
 
 .line-inner {
   display: block;
   opacity: 0;
   transform: translateY(110%);
-  transition: opacity 0s, transform 1s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: opacity 0s, transform 1s var(--ease-out);
 }
 
 .line-inner.is-visible {
@@ -125,7 +145,7 @@ input, textarea {
 .hero-enter {
   opacity: 0;
   transform: translateY(18px);
-  animation: heroFadeUp 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  animation: heroFadeUp 1.2s var(--ease-out) forwards;
 }
 
 .hero-enter-delay-1 { animation-delay: 0.3s;  }
@@ -144,16 +164,20 @@ input, textarea {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 12px 24px;
+  gap: 8px;
+  padding: 14px 26px;
+  border-radius: var(--radius-md);
   font-family: var(--font-body);
   font-size: var(--text-body-small);
   font-weight: 600;
-  border: none;
+  letter-spacing: -0.01em;
   white-space: nowrap;
-  position: relative;
-  overflow: hidden;
-  isolation: isolate;
-  transition: color 0.3s ease;
+  border: 1px solid transparent;
+  transition: transform 0.25s var(--ease-out),
+              box-shadow 0.25s var(--ease-out),
+              background-color 0.25s ease,
+              border-color 0.25s ease,
+              color 0.25s ease;
 }
 
 .btn span {
@@ -161,54 +185,45 @@ input, textarea {
   z-index: 1;
 }
 
-/* Fill slides up on hover */
 .btn--primary {
-  background: linear-gradient(
-    to top,
-    var(--color-primary-hover) 50%,
-    var(--color-primary) 50%
-  );
-  background-size: 100% 200%;
-  background-position: bottom;
-  color: var(--color-bg);
-  border: 1px solid var(--color-primary);
-  transition: background-position 0.45s cubic-bezier(0.16, 1, 0.3, 1),
-              border-color 0.3s ease;
+  background: var(--gradient-accent);
+  color: #FFFFFF;
+  box-shadow: var(--shadow-sm);
 }
 
 .btn--primary:hover {
-  background-position: top;
-  border-color: var(--color-primary-hover);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-accent);
 }
 
 .btn--primary:active {
-  background-position: top;
-  filter: brightness(0.92);
+  transform: translateY(0);
+  filter: brightness(0.96);
 }
 
 .btn--primary:disabled {
-  opacity: 0.4;
+  opacity: 0.5;
   cursor: not-allowed;
-  background-position: bottom;
+  transform: none;
+  box-shadow: none;
 }
 
 .btn--secondary {
-  background: linear-gradient(
-    to top,
-    var(--color-surface-raised) 50%,
-    transparent 50%
-  );
-  background-size: 100% 200%;
-  background-position: bottom;
-  color: var(--color-primary);
-  border: 1px solid var(--color-border-medium);
-  transition: background-position 0.45s cubic-bezier(0.16, 1, 0.3, 1),
-              border-color 0.3s ease;
+  background-color: var(--color-bg);
+  color: var(--color-ink);
+  border-color: var(--color-border-medium);
+  box-shadow: var(--shadow-sm);
 }
 
 .btn--secondary:hover {
-  background-position: top;
-  border-color: var(--color-border-strong);
+  transform: translateY(-2px);
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+  box-shadow: var(--shadow-md);
+}
+
+.btn--secondary:active {
+  transform: translateY(0);
 }
 
 /* ─── Mobile ─────────────────────────────────────────────────────── */
@@ -216,5 +231,23 @@ input, textarea {
 @media (max-width: 640px) {
   .container {
     padding: 0 var(--space-1);
+  }
+}
+
+/* ─── Reduced motion ─────────────────────────────────────────────── */
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .reveal,
+  .line-inner,
+  .hero-enter {
+    opacity: 1 !important;
+    transform: none !important;
   }
 }

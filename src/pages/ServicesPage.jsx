@@ -12,7 +12,7 @@ const services = [
     image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80&auto=format&fit=crop',
     imageAlt: 'Laptop s financijskim grafikonima',
     paragraphs: [
-      'Profesionalno računovodstvo je temelj svakog uspješnog poslovanja. U Dinamičan Sport nudimo sveobuhvatne računovodstvene usluge koje vam osiguravaju jasan uvid u financijsko stanje tvrtke — bez stresa oko rokova, propisa i zakonskih obveza.',
+      'Profesionalno računovodstvo je temelj svakog uspješnog poslovanja. U Dinamičan Ured nudimo sveobuhvatne računovodstvene usluge koje vam osiguravaju jasan uvid u financijsko stanje tvrtke — bez stresa oko rokova, propisa i zakonskih obveza.',
       'Naši certificirani stručnjaci koriste najnovije računovodstvene softvere koji garantiraju točnost i transparentnost na svakom koraku. Bez obzira radi li se o malom obrtu ili rastućoj tvrtki, prilagođavamo se vašim potrebama i raspoređujemo resurse tamo gdje su najpotrebniji.',
     ],
     included: [
@@ -131,7 +131,7 @@ function ServiceSection({ service, index }) {
             src={service.image}
             alt={service.imageAlt}
             className="sp-service__image"
-            loading="lazy"
+            loading="eager"
           />
         </div>
       </div>
@@ -158,6 +158,21 @@ function PageHero() {
             računovodstva do snažne digitalne prisutnosti.
           </p>
         </div>
+
+        <nav className="sp-hero__index hero-enter hero-enter-delay-3">
+          {services.map((s) => (
+            <a key={s.id} href={`#${s.id}`} className="sp-hero__index-item"
+              onClick={(e) => {
+                e.preventDefault()
+                document.getElementById(s.id)?.scrollIntoView({ behavior: 'smooth' })
+              }}
+            >
+              <span className="sp-hero__index-num">{s.number}</span>
+              <span className="sp-hero__index-title">{s.title}</span>
+              <span className="sp-hero__index-arrow">↗</span>
+            </a>
+          ))}
+        </nav>
       </div>
     </section>
   )

@@ -1,10 +1,10 @@
 .marquee {
   overflow: hidden;
-  border-top: 1px solid var(--color-border-subtle);
-  border-bottom: 1px solid var(--color-border-subtle);
-  background-color: var(--color-surface);
-  padding: 16px 0;
+  background: var(--gradient-ink);
+  padding: 22px 0;
   user-select: none;
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
+  mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
 }
 
 .marquee__track {
@@ -22,26 +22,32 @@
   flex-shrink: 0;
   display: inline-flex;
   align-items: center;
-  font-family: var(--font-body);
-  font-size: var(--text-overline);
+  font-family: var(--font-display);
+  font-size: var(--text-caption);
   font-weight: 600;
-  letter-spacing: 0.12em;
-  color: var(--color-text-secondary);
+  letter-spacing: 0.14em;
+  color: var(--color-text-on-dark);
   padding: 0 var(--space-2);
   transition: color 0.2s ease;
 }
 
 .marquee:hover .marquee__item {
-  color: var(--color-text);
+  color: #FFFFFF;
 }
 
 .marquee__sep {
   margin-left: var(--space-2);
-  color: var(--color-border-medium);
-  font-weight: 400;
+  color: var(--color-primary);
+  font-weight: 700;
 }
 
 @keyframes marqueeScroll {
   from { transform: translateX(0); }
   to   { transform: translateX(-33.333%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee__track {
+    animation: none;
+  }
 }

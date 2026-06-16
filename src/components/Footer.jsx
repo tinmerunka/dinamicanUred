@@ -10,7 +10,7 @@ export default function Footer() {
   return (
     <footer className="footer">
       <div className="container footer__inner">
-        <p className="footer__logo">Dinamičan Sport</p>
+        <p className="footer__logo">Dinamičan Ured</p>
 
         <nav className="footer__nav">
           <a href="#about" onClick={(e) => { e.preventDefault(); scrollTo('about') }}>O nama</a>
@@ -19,7 +19,7 @@ export default function Footer() {
         </nav>
 
         <p className="footer__copy">
-          © {year} Dinamičan Sport. Sva prava zadržana.
+          © {year} Dinamičan Ured. Sva prava zadržana.
         </p>
       </div>
     </footer>

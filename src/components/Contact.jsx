@@ -42,7 +42,7 @@ export default function Contact() {
                 id="name"
                 name="name"
                 type="text"
-                placeholder="Ana Kovač"
+                placeholder="Ime i Prezime"
                 required
                 value={fields.name}
                 onChange={handleChange}
@@ -56,7 +56,7 @@ export default function Contact() {
                 id="email"
                 name="email"
                 type="email"
-                placeholder="ana@tvrtka.hr"
+                placeholder="mail@mail.com"
                 required
                 value={fields.email}
                 onChange={handleChange}
@@ -107,7 +107,7 @@ export default function Contact() {
               <div>
                 <p className="contact__info-label">Telefon / WhatsApp</p>
                 <a href="tel:+38500000000" className="contact__info-value">
-                  +385 00 000 0000
+                  +385 98 440 460
                 </a>
               </div>
             </div>

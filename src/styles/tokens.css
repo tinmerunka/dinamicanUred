@@ -1,44 +1,53 @@
 :root {
-  /* Brand */
-  --color-primary: #78716C;
-  --color-primary-hover: #57534E;
-  --color-primary-active: #44403C;
-  --color-secondary: #A8A29E;
-  --color-tertiary: #1C1917;
+  /* Brand — dynamic blue → indigo accent on authority navy */
+  --color-primary: #2563EB;
+  --color-primary-hover: #1D4ED8;
+  --color-primary-active: #1E40AF;
+  --color-accent: #4F46E5;
+  --color-secondary: #64748B;
+  --color-tertiary: #0F172A;
+
+  /* Gradients */
+  --gradient-accent: linear-gradient(135deg, #2563EB 0%, #4F46E5 100%);
+  --gradient-ink: linear-gradient(165deg, #0F172A 0%, #1E293B 100%);
+  --gradient-glow: radial-gradient(60% 60% at 50% 0%, rgba(79, 70, 229, 0.16) 0%, rgba(37, 99, 235, 0) 70%);
 
   /* Surfaces */
-  --color-bg: #FAFAF9;
-  --color-surface: #F5F5F4;
-  --color-surface-raised: #EFEDEB;
+  --color-bg: #FFFFFF;
+  --color-surface: #F8FAFC;
+  --color-surface-raised: #F1F5F9;
+  --color-ink: #0F172A;
+  --color-accent-soft: #EEF2FF;
 
   /* Content */
-  --color-text: #1C1917;
-  --color-text-secondary: #57534E;
-  --color-text-tertiary: #A8A29E;
+  --color-text: #0F172A;
+  --color-text-secondary: #475569;
+  --color-text-tertiary: #94A3B8;
+  --color-text-on-dark: #E2E8F0;
 
   /* Borders */
-  --color-border-subtle: #E7E5E4;
-  --color-border-medium: #D6D3D1;
-  --color-border-strong: #A8A29E;
+  --color-border-subtle: #E2E8F0;
+  --color-border-medium: #CBD5E1;
+  --color-border-strong: #94A3B8;
 
   /* Semantic */
-  --color-success: #65A30D;
+  --color-success: #16A34A;
   --color-warning: #CA8A04;
   --color-error: #DC2626;
 
   /* Typography */
-  --font-display: 'Libre Baskerville', Georgia, 'Times New Roman', serif;
-  --font-body: 'Inter', -apple-system, 'Segoe UI', Helvetica, sans-serif;
+  --font-display: 'Zalando Sans', 'Inter', -apple-system, 'Segoe UI', sans-serif;
+  --font-body: 'Zalando Sans', 'Inter', -apple-system, 'Segoe UI', Helvetica, sans-serif;
 
   /* Type scale */
-  --text-display: 40px;
-  --text-headline: 30px;
+  --text-display: 44px;
+  --text-headline: 32px;
   --text-subhead: 22px;
-  --text-body-large: 20px;
+  --text-body-large: 19px;
   --text-body: 17px;
   --text-body-small: 15px;
   --text-caption: 13px;
-  --text-overline: 11px;
+  --text-overline: 12px;
 
   /* Spacing (12px base) */
   --space-1: 12px;
@@ -53,7 +62,24 @@
   /* Section spacing */
   --section-gap: 120px;
   --section-gap-tablet: 84px;
-  --section-gap-mobile: 60px;
+  --section-gap-mobile: 64px;
+
+  /* Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  /* Shadows — soft, layered elevation */
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.06), 0 1px 3px rgba(15, 23, 42, 0.08);
+  --shadow-md: 0 4px 6px -1px rgba(15, 23, 42, 0.08), 0 2px 4px -2px rgba(15, 23, 42, 0.06);
+  --shadow-lg: 0 12px 20px -6px rgba(15, 23, 42, 0.10), 0 4px 8px -4px rgba(15, 23, 42, 0.06);
+  --shadow-xl: 0 24px 40px -12px rgba(15, 23, 42, 0.16), 0 8px 16px -8px rgba(15, 23, 42, 0.08);
+  --shadow-accent: 0 8px 24px -6px rgba(37, 99, 235, 0.45);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
 
   /* Layout */
   --max-width: 1200px;

@@ -33,7 +33,7 @@ export default function About() {
             </span>
           </h2>
           <p className="about__text">
-            Dinamičan Sport osnovana je s jasnom misijom — pružati malim i
+            Dinamičan Ured osnovan je s jasnom misijom — pružati malim i
             srednjim poduzećima stručne financijske i digitalne usluge koje im
             omogućuju da se fokusiraju na ono što rade najbolje.
           </p>
@@ -45,7 +45,7 @@ export default function About() {
           </p>
           <div className="about__stats">
             <Stat target={100} suffix="+" label="Zadovoljnih klijenata" inView={inView} />
-            <Stat target={5}   suffix="+" label="Godina iskustva" inView={inView} />
+            <Stat target={15}   suffix="+" label="Godina iskustva" inView={inView} />
             <Stat target={4}   suffix=""  label="Ključne usluge" inView={inView} />
           </div>
         </div>
@@ -53,9 +53,9 @@ export default function About() {
         <div className={`about__image-wrap reveal reveal-d2${inView ? ' is-visible' : ''}`}>
           <img
             src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=700&q=80&auto=format&fit=crop"
-            alt="Tim Dinamičan Sport na poslu"
+            alt="Tim Dinamičan Ured na poslu"
             className="about__image"
-            loading="lazy"
+            loading="eager"
           />
         </div>
       </div>
