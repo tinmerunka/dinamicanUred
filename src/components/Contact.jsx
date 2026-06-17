@@ -106,7 +106,7 @@ export default function Contact() {
               </svg>
               <div>
                 <p className="contact__info-label">Telefon / WhatsApp</p>
-                <a href="tel:+38500000000" className="contact__info-value">
+                <a href="tel:+38598440460" className="contact__info-value">
                   +385 98 440 460
                 </a>
               </div>

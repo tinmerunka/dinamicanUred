@@ -34,7 +34,7 @@ export default function Navbar() {
     <nav className={`navbar${scrolled ? ' navbar--scrolled' : ''}`}>
       <div className="container navbar__inner">
         <Link to="/" className="navbar__logo" onClick={() => setMenuOpen(false)}>
-          <img src="/logo.png" alt="Dinamičan Ured" className="navbar__logo-img" />
+          <img src="/logo_transparent.png" alt="Dinamičan Ured" className="navbar__logo-img" />
           <span className="navbar__logo-text">Dinamičan Ured</span>
         </Link>
 
@@ -52,7 +52,13 @@ export default function Navbar() {
             </Link>
           </li>
           <li>
-            <a href="#contact" onClick={(e) => handleScrollLink(e, 'contact')}>Kontakt</a>
+            <a
+              href="#contact"
+              className="navbar__cta"
+              onClick={(e) => handleScrollLink(e, 'contact')}
+            >
+              Kontaktirajte nas
+            </a>
           </li>
         </ul>
 

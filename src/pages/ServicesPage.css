@@ -10,7 +10,7 @@
 
 /* ─── Page Hero ──────────────────────────────────────────────────── */
 .sp-hero {
-  padding-top: 150px;
+  padding-top: 180px;
   padding-bottom: var(--space-8);
   overflow: hidden;
   position: relative;
@@ -369,7 +369,7 @@
 
 @media (max-width: 640px) {
   .sp-hero {
-    padding-top: 124px;
+    padding-top: 150px;
     padding-bottom: var(--space-5);
   }
 
