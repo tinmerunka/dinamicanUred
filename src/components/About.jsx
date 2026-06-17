@@ -33,7 +33,7 @@ export default function About() {
             </span>
           </h2>
           <p className="about__text">
-            Dinamičan Ured osnovan je s jasnom misijom — pružati malim i
+            Dinamičan Ured osnovan je s jasnom misijom, pružati malim i
             srednjim poduzećima stručne financijske i digitalne usluge koje im
             omogućuju da se fokusiraju na ono što rade najbolje.
           </p>

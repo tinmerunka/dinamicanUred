@@ -98,7 +98,7 @@
   transform: scaleX(1) !important;
 }
 
-/* CTA — link styled as a button */
+/* CTA -link styled as a button */
 .navbar__links a.navbar__cta {
   display: inline-flex;
   align-items: center;

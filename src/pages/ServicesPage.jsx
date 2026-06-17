@@ -12,7 +12,7 @@ const services = [
     image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80&auto=format&fit=crop',
     imageAlt: 'Laptop s financijskim grafikonima',
     paragraphs: [
-      'Profesionalno računovodstvo je temelj svakog uspješnog poslovanja. U Dinamičan Ured nudimo sveobuhvatne računovodstvene usluge koje vam osiguravaju jasan uvid u financijsko stanje tvrtke — bez stresa oko rokova, propisa i zakonskih obveza.',
+      'Profesionalno računovodstvo je temelj svakog uspješnog poslovanja. U Dinamičan Ured nudimo sveobuhvatne računovodstvene usluge koje vam osiguravaju jasan uvid u financijsko stanje tvrtke, bez stresa oko rokova, propisa i zakonskih obveza.',
       'Naši certificirani stručnjaci koriste najnovije računovodstvene softvere koji garantiraju točnost i transparentnost na svakom koraku. Bez obzira radi li se o malom obrtu ili rastućoj tvrtki, prilagođavamo se vašim potrebama i raspoređujemo resurse tamo gdje su najpotrebniji.',
     ],
     included: [
@@ -28,11 +28,11 @@ const services = [
     id: 'drustvene-mreze',
     number: '02',
     title: 'Vođenje društvenih mreža',
-    subtitle: 'Vaša digitalna prisutnost — u pravim rukama.',
+    subtitle: 'Vaša digitalna prisutnost, u pravim rukama.',
     image: 'https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?w=800&q=80&auto=format&fit=crop',
     imageAlt: 'Upravljanje društvenim mrežama na mobitelu',
     paragraphs: [
-      'U digitalnom dobu, prisutnost na društvenim mrežama nije luksuz — to je nužnost. Preuzimamo kompletan menadžment vaših profila kako biste se vi mogli fokusirati na ono što zaista znate raditi, dok mi gradimo vašu online reputaciju.',
+      'U digitalnom dobu, prisutnost na društvenim mrežama nije luksuz, to je nužnost. Preuzimamo kompletan menadžment vaših profila kako biste se vi mogli fokusirati na ono što zaista znate raditi, dok mi gradimo vašu online reputaciju.',
       'Razvijamo konzistentnu vizualnu komunikaciju, pišemo sadržaj koji angažira vašu ciljnu publiku i analiziramo podatke da bismo svaki tjedan bili bolji od prethodnog. Vaš brand postaje prepoznatljiv, dosljedan i vjerodostojan.',
     ],
     included: [
@@ -48,11 +48,11 @@ const services = [
     id: 'osnivanje',
     number: '03',
     title: 'Osnivanje firme i administracija',
-    subtitle: 'Od ideje do registrirane tvrtke — mi vas vodimo.',
+    subtitle: 'Od ideje do registrirane tvrtke, mi vas vodimo.',
     image: 'https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80&auto=format&fit=crop',
     imageAlt: 'Potpisivanje osnivačkih dokumenata',
     paragraphs: [
-      'Pokretanje vlastitog posla uzbudljivo je, ali administrativni procesi mogu biti obeshrabrujući. Naš tim preuzima sve birokratske korake — od odabira pravnog oblika do prve prijave u porezni sustav — kako biste vi mogli brže startati.',
+      'Pokretanje vlastitog posla uzbudljivo je, ali administrativni procesi mogu biti obeshrabrujući. Naš tim preuzima sve birokratske korake, od odabira pravnog oblika do prve prijave u porezni sustav, kako biste vi mogli brže startati.',
       'Imamo iskustvo s osnivanjem obrta, jednostavnih d.o.o.-a i složenijih korporativnih struktura. Savjetujemo vas koji oblik poslovanja odgovara vašoj djelatnosti, a zatim provodimo cijeli proces brzo i bez komplikacija.',
     ],
     included: [
@@ -72,7 +72,7 @@ const services = [
     image: 'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800&q=80&auto=format&fit=crop',
     imageAlt: 'Poslovni sastanak i savjetovanje',
     paragraphs: [
-      'Svaka tvrtka prolazi kroz izazove — od optimizacije troškova do planiranja ekspanzije. Naše poslovno savjetovanje temelji se na konkretnim podacima, stvarnim brojkama i godinama iskustva u radu s poduzećima različitih veličina i sektora.',
+      'Svaka tvrtka prolazi kroz izazove, od optimizacije troškova do planiranja ekspanzije. Naše poslovno savjetovanje temelji se na konkretnim podacima, stvarnim brojkama i godinama iskustva u radu s poduzećima različitih veličina i sektora.',
       'Ne dajemo generičke odgovore. Dubinski analiziramo vašu situaciju, identificiramo prilike i rizike te predlažemo konkretne mjere koje možete odmah primijeniti. Cilj nam je da svaki sastanak donesete kući s jasnim akcijskim planom.',
     ],
     included: [
@@ -154,7 +154,7 @@ function PageHero() {
             </span>
           </h1>
           <p className="sp-hero__subtitle hero-enter hero-enter-delay-3">
-            Sve što vaša firma treba za rast i uspjeh — od preciznog
+            Sve što vaša firma treba za rast i uspjeh, od preciznog
             računovodstva do snažne digitalne prisutnosti.
           </p>
         </div>

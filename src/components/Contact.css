@@ -101,7 +101,7 @@
   color: var(--color-text-tertiary);
 }
 
-/* Info panel — dark ink card */
+/* Info panel -dark ink card */
 .contact__info {
   display: flex;
   flex-direction: column;

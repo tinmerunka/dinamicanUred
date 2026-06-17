@@ -26,7 +26,7 @@ export default function Contact() {
           <p className="overline">Kontakt</p>
           <h2 className="contact__title">Stupite u kontakt</h2>
           <p className="contact__subtitle">
-            Javite nam se — odgovaramo unutar jednog radnog dana.
+            Javite nam se, odgovaramo unutar jednog radnog dana.
           </p>
         </div>
 

@@ -52,7 +52,7 @@
   background-clip: text;
   -webkit-text-fill-color: transparent;
   color: transparent;
-  /* background-clip:text only paints inside the element box — extend it
+  /* background-clip:text only paints inside the element box -extend it
      downward so descenders (g, j) aren't left unpainted/clipped */
   padding-bottom: 0.25em;
   margin-bottom: -0.25em;

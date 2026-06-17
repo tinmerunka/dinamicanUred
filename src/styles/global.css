@@ -11,7 +11,7 @@ html {
   font-size: 16px;
 }
 
-/* Hide native cursor on pointer devices — custom cursor takes over */
+/* Hide native cursor on pointer devices -custom cursor takes over */
 @media (hover: hover) and (pointer: fine) {
   * {
     cursor: none !important;

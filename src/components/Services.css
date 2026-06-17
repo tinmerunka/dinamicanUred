@@ -21,7 +21,7 @@
   line-height: 1.6;
 }
 
-/* Grid — modern elevated cards */
+/* Grid -modern elevated cards */
 .services__grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -96,7 +96,7 @@
   color: #FFFFFF;
 }
 
-/* Arrow — slides in on hover */
+/* Arrow -slides in on hover */
 .service-card__arrow {
   color: var(--color-primary);
   opacity: 0;

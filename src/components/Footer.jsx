@@ -5,7 +5,7 @@ export default function Footer() {
     document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' })
   }
 
-  const year = 2025
+  const year = new Date().getFullYear()
 
   return (
     <footer className="footer">

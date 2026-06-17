@@ -14,7 +14,7 @@ const services = [
       </svg>
     ),
     title: 'Knjigovodstvo i računovodstvo',
-    description: 'Vođenje poslovnih knjiga, PDV prijave, godišnji financijski obračuni i porezno savjetovanje — prema važećim propisima.',
+    description: 'Vođenje poslovnih knjiga, PDV prijave, godišnji financijski obračuni i porezno savjetovanje, prema važećim propisima.',
     delay: '',
   },
   {
@@ -25,7 +25,7 @@ const services = [
       </svg>
     ),
     title: 'Vođenje društvenih mreža',
-    description: 'Strateško upravljanje Instagram, Facebook i LinkedIn profilima — kreiranje sadržaja, rast pratitelja i analitika.',
+    description: 'Strateško upravljanje Instagram, Facebook i LinkedIn profilima, kreiranje sadržaja, rast pratitelja i analitika.',
     delay: 'reveal-d1',
   },
   {
@@ -79,7 +79,7 @@ export default function Services() {
           <p className="overline">Usluge</p>
           <h2 className="services__title">Što nudimo</h2>
           <p className="services__subtitle">
-            Sve što vašoj firmi treba za uspješno poslovanje — pod jednim krovom.
+            Sve što vašoj firmi treba za uspješno poslovanje, pod jednim krovom.
           </p>
         </div>
 

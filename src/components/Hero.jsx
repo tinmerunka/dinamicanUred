@@ -25,7 +25,7 @@ export default function Hero() {
 
           <p className="hero__subtitle hero-enter hero-enter-delay-3">
             Dinamičan Ured pruža profesionalne usluge knjigovodstva, upravljanja
-            društvenim mrežama i poslovnog savjetovanja — sve na jednom mjestu.
+            društvenim mrežama i poslovnog savjetovanja, sve na jednom mjestu.
           </p>
           <div className="hero__actions hero-enter hero-enter-delay-4">
             <button className="btn btn--primary" onClick={() => scrollTo('services')}>
