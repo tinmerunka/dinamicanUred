@@ -1,24 +1,28 @@
 import { useEffect, useRef, useState } from 'react'
 
-export function useInView(options) {
+export function useInView({ threshold = 0.15, rootMargin = '0px 0px -8% 0px' } = {}) {
   const ref = useRef(null)
   const [inView, setInView] = useState(false)
 
   useEffect(() => {
     const el = ref.current
     if (!el) return
+    if (typeof IntersectionObserver === 'undefined') {
+      setInView(true)
+      return
+    }
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {
           setInView(true)
-          observer.unobserve(el)
+          observer.disconnect()
         }
       },
-      { threshold: 0.12, ...options }
+      { threshold, rootMargin }
     )
     observer.observe(el)
     return () => observer.disconnect()
-  }, [])
+  }, [threshold, rootMargin])
 
   return [ref, inView]
 }

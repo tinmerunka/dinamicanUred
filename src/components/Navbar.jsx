@@ -1,77 +1,90 @@
-import { useState, useEffect } from 'react'
-import { Link, useNavigate, useLocation } from 'react-router-dom'
+import { useEffect, useState } from 'react'
+import { Link, NavLink, useLocation } from 'react-router-dom'
+import Icon from './Icon'
 import './Navbar.css'
 
+const LINKS = [
+  { to: '/usluge', label: 'Usluge' },
+  { to: '/#o-nama', label: 'O nama' },
+  { to: '/#proces', label: 'Kako radimo' },
+  { to: '/#pitanja', label: 'Pitanja' },
+]
+
 export default function Navbar() {
-  const [menuOpen, setMenuOpen] = useState(false)
+  const [open, setOpen] = useState(false)
   const [scrolled, setScrolled] = useState(false)
-  const navigate = useNavigate()
   const location = useLocation()
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 20)
-    window.addEventListener('scroll', onScroll)
+    const onScroll = () => setScrolled(window.scrollY > 24)
+    onScroll()
+    window.addEventListener('scroll', onScroll, { passive: true })
     return () => window.removeEventListener('scroll', onScroll)
   }, [])
 
-  // Close menu and reset scroll indicator on route change
-  useEffect(() => {
-    setMenuOpen(false)
-    setScrolled(false)
-  }, [location.pathname])
+  useEffect(() => { setOpen(false) }, [location.pathname, location.hash])
 
-  const handleScrollLink = (e, id) => {
-    e.preventDefault()
-    setMenuOpen(false)
-    if (location.pathname === '/') {
-      document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' })
-    } else {
-      navigate(`/#${id}`)
+  useEffect(() => {
+    document.body.style.overflow = open ? 'hidden' : ''
+    const onKey = (e) => e.key === 'Escape' && setOpen(false)
+    window.addEventListener('keydown', onKey)
+    return () => {
+      document.body.style.overflow = ''
+      window.removeEventListener('keydown', onKey)
     }
-  }
+  }, [open])
+
+  const cls = ['nav', scrolled && 'nav--scrolled', open && 'nav--open'].filter(Boolean).join(' ')
 
   return (
-    <nav className={`navbar${scrolled ? ' navbar--scrolled' : ''}`}>
-      <div className="container navbar__inner">
-        <Link to="/" className="navbar__logo" onClick={() => setMenuOpen(false)}>
-          <img src="/logo_transparent.png" alt="Dinamičan Ured" className="navbar__logo-img" />
-          <span className="navbar__logo-text">Dinamičan Ured</span>
+    <header className={cls}>
+      <div className="container nav__inner">
+        <Link to="/" className="nav__brand" aria-label="Dinamičan Ured, početna">
+          <img src="/logo_transparent.png" alt="" className="nav__logo" width="48" height="48" />
+          <span className="nav__wordmark">
+            Dinamičan <em>Ured</em>
+          </span>
         </Link>
 
-        <ul className={`navbar__links${menuOpen ? ' navbar__links--open' : ''}`}>
-          <li>
-            <a href="#about" onClick={(e) => handleScrollLink(e, 'about')}>O nama</a>
-          </li>
-          <li>
-            <Link
-              to="/usluge"
-              onClick={() => setMenuOpen(false)}
-              className={location.pathname === '/usluge' ? 'navbar__link--active' : ''}
-            >
-              Usluge
-            </Link>
-          </li>
-          <li>
-            <a
-              href="#contact"
-              className="navbar__cta"
-              onClick={(e) => handleScrollLink(e, 'contact')}
-            >
-              Kontaktirajte nas
-            </a>
-          </li>
-        </ul>
+        <nav className="nav__links" aria-label="Glavna navigacija">
+          {LINKS.map((l) =>
+            l.to.startsWith('/#') ? (
+              <Link key={l.to} to={l.to} className="nav__link">{l.label}</Link>
+            ) : (
+              <NavLink key={l.to} to={l.to} className="nav__link">{l.label}</NavLink>
+            )
+          )}
+        </nav>
+
+        <Link to="/#kontakt" className="btn btn--brass nav__cta">
+          Zatražite ponudu
+        </Link>
 
         <button
-          className={`navbar__burger${menuOpen ? ' navbar__burger--open' : ''}`}
-          onClick={() => setMenuOpen(!menuOpen)}
-          aria-label="Izbornik"
+          className="nav__burger"
+          aria-label={open ? 'Zatvori izbornik' : 'Otvori izbornik'}
+          aria-expanded={open}
+          aria-controls="mobile-menu"
+          onClick={() => setOpen((v) => !v)}
         >
-          <span />
-          <span />
-          <span />
+          <Icon name={open ? 'close' : 'menu'} size={24} />
         </button>
       </div>
-    </nav>
+
+      <div id="mobile-menu" className="nav__sheet" hidden={!open}>
+        <nav className="container nav__sheet-inner" aria-label="Mobilna navigacija">
+          {LINKS.map((l, i) => (
+            <Link key={l.to} to={l.to} className="nav__sheet-link" style={{ '--i': i }}>
+              <span>{l.label}</span>
+              <Icon name="arrowUpRight" size={22} />
+            </Link>
+          ))}
+          <Link to="/#kontakt" className="btn btn--brass nav__sheet-cta">
+            Zatražite ponudu
+            <Icon name="arrowRight" />
+          </Link>
+        </nav>
+      </div>
+    </header>
   )
 }

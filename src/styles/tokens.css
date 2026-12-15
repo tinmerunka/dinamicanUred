@@ -1,87 +1,89 @@
+/*
+  Dinamičan Ured — design tokens
+  Direction: Trust & Authority + Swiss-modern grid, editorial serif display
+  that echoes the Didone "DU" monogram. Ink navy + warm ivory + brass.
+*/
 :root {
-  /* Brand -dynamic blue → indigo accent on authority navy */
-  --color-primary: #2563EB;
-  --color-primary-hover: #1D4ED8;
-  --color-primary-active: #1E40AF;
-  --color-accent: #4F46E5;
-  --color-secondary: #64748B;
-  --color-tertiary: #0F172A;
+  /* Ink (dark surfaces) */
+  --ink-900: #08121C;
+  --ink-800: #0C1824;
+  --ink-700: #13263A;
+  --ink-600: #1D3550;
+  --ink-line: rgba(255, 255, 255, 0.10);
+  --ink-line-strong: rgba(255, 255, 255, 0.18);
 
-  /* Gradients */
-  --gradient-accent: linear-gradient(135deg, #2563EB 0%, #4F46E5 100%);
-  --gradient-ink: linear-gradient(165deg, #0F172A 0%, #1E293B 100%);
-  --gradient-glow: radial-gradient(60% 60% at 50% 0%, rgba(79, 70, 229, 0.16) 0%, rgba(37, 99, 235, 0) 70%);
+  /* Paper (light surfaces) */
+  --paper: #F7F5F0;
+  --paper-2: #EFEBE2;
+  --white: #FFFFFF;
+  --line: #E2DCCF;
+  --line-strong: #CFC6B4;
 
-  /* Surfaces */
-  --color-bg: #FFFFFF;
-  --color-surface: #F8FAFC;
-  --color-surface-raised: #F1F5F9;
-  --color-ink: #0F172A;
-  --color-accent-soft: #EEF2FF;
+  /* Brass accent */
+  --brass: #C9973F;          /* decorative + on dark (7.2:1 on ink-800) */
+  --brass-light: #E3BE77;
+  --brass-ink: #8A6220;      /* text on paper (4.7:1) */
+  --brass-soft: rgba(201, 151, 63, 0.14);
 
-  /* Content */
-  --color-text: #0F172A;
-  --color-text-secondary: #475569;
-  --color-text-tertiary: #94A3B8;
-  --color-text-on-dark: #E2E8F0;
+  /* Text */
+  --text: #0C1824;
+  --text-muted: #4A5563;     /* 7:1 on paper */
+  --text-on-ink: #F3F1EC;
+  --text-on-ink-muted: #A9B4C2; /* 8:1 on ink-800 */
 
-  /* Borders */
-  --color-border-subtle: #E2E8F0;
-  --color-border-medium: #CBD5E1;
-  --color-border-strong: #94A3B8;
-
-  /* Semantic */
-  --color-success: #16A34A;
-  --color-warning: #CA8A04;
-  --color-error: #DC2626;
+  --success: #2F8F5B;
+  --error: #C2410C;
 
   /* Typography */
-  --font-display: 'Zalando Sans', 'Inter', -apple-system, 'Segoe UI', sans-serif;
-  --font-body: 'Zalando Sans', 'Inter', -apple-system, 'Segoe UI', Helvetica, sans-serif;
+  --font-display: 'Playfair Display', 'Times New Roman', Georgia, serif;
+  --font-body: 'Manrope', -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
 
-  /* Type scale */
-  --text-display: 44px;
-  --text-headline: 32px;
-  --text-subhead: 22px;
-  --text-body-large: 19px;
-  --text-body: 17px;
-  --text-body-small: 15px;
-  --text-caption: 13px;
-  --text-overline: 12px;
+  --fs-hero: clamp(2.75rem, 6.4vw, 5.75rem);
+  --fs-h1: clamp(2.5rem, 5vw, 4.25rem);
+  --fs-h2: clamp(2rem, 3.6vw, 3.25rem);
+  --fs-h3: clamp(1.25rem, 1.6vw, 1.5rem);
+  --fs-lead: clamp(1.0625rem, 1.3vw, 1.25rem);
+  --fs-body: 1rem;
+  --fs-small: 0.9375rem;
+  --fs-caption: 0.8125rem;
+  --fs-eyebrow: 0.75rem;
 
-  /* Spacing (12px base) */
-  --space-1: 12px;
-  --space-2: 24px;
-  --space-3: 36px;
-  --space-4: 48px;
-  --space-5: 60px;
-  --space-6: 72px;
-  --space-7: 96px;
-  --space-8: 120px;
-
-  /* Section spacing */
-  --section-gap: 120px;
-  --section-gap-tablet: 84px;
-  --section-gap-mobile: 64px;
+  /* Spacing */
+  --sp-1: 0.5rem;
+  --sp-2: 1rem;
+  --sp-3: 1.5rem;
+  --sp-4: 2rem;
+  --sp-5: 3rem;
+  --sp-6: 4rem;
+  --sp-7: 6rem;
+  --sp-8: 8rem;
+  --section-y: clamp(3.5rem, 7vw, 6rem);
+  --gutter: clamp(1.25rem, 4vw, 2.5rem);
 
   /* Radius */
-  --radius-sm: 8px;
-  --radius-md: 12px;
-  --radius-lg: 16px;
-  --radius-xl: 24px;
-  --radius-full: 9999px;
+  --r-sm: 8px;
+  --r-md: 14px;
+  --r-lg: 22px;
+  --r-xl: 32px;
+  --r-full: 999px;
 
-  /* Shadows -soft, layered elevation */
-  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.06), 0 1px 3px rgba(15, 23, 42, 0.08);
-  --shadow-md: 0 4px 6px -1px rgba(15, 23, 42, 0.08), 0 2px 4px -2px rgba(15, 23, 42, 0.06);
-  --shadow-lg: 0 12px 20px -6px rgba(15, 23, 42, 0.10), 0 4px 8px -4px rgba(15, 23, 42, 0.06);
-  --shadow-xl: 0 24px 40px -12px rgba(15, 23, 42, 0.16), 0 8px 16px -8px rgba(15, 23, 42, 0.08);
-  --shadow-accent: 0 8px 24px -6px rgba(37, 99, 235, 0.45);
+  /* Shadows */
+  --shadow-sm: 0 1px 2px rgba(12, 24, 36, 0.06);
+  --shadow-md: 0 10px 30px -12px rgba(12, 24, 36, 0.18);
+  --shadow-lg: 0 30px 60px -24px rgba(12, 24, 36, 0.35);
 
   /* Motion */
-  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 180ms;
+  --dur: 280ms;
+
+  /* Z-index scale */
+  --z-base: 1;
+  --z-raised: 10;
+  --z-nav: 50;
+  --z-overlay: 60;
 
   /* Layout */
-  --max-width: 1200px;
-  --max-width-text: 680px;
+  --max-w: 1240px;
+  --nav-h: 76px;
 }
