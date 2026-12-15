@@ -1,5 +1,6 @@
 import Icon from './Icon'
 import Reveal from './Reveal'
+import { PHOTOS } from '../data/site'
 import './About.css'
 
 const VALUES = [
@@ -16,7 +17,7 @@ const VALUES = [
   {
     icon: 'layers',
     title: 'Sve na jednom mjestu',
-    text: 'Financije, administracija i digitalni marketing usklađeni u jednom timu.',
+    text: 'Financije, administracija i IT rješenja usklađeni u jednom timu.',
   },
   {
     icon: 'clock',
@@ -32,11 +33,11 @@ export default function About() {
         <Reveal className="about__media">
           <div className="about__photo">
             <img
-              src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=1100&q=75&auto=format&fit=crop"
-              alt="Tim Dinamičan Ureda u radu"
+              src={PHOTOS.team.src}
+              alt={PHOTOS.team.alt}
               loading="lazy"
-              width="1100"
-              height="1300"
+              width="1200"
+              height="1600"
             />
           </div>
           <div className="about__seal" aria-hidden="true">
@@ -52,14 +53,14 @@ export default function About() {
             </h2>
             <p className="about__lead">
               Dinamičan Ured osnovan je s jasnom misijom: pružiti malim i srednjim
-              poduzećima stručne financijske i digitalne usluge, kako bi se mogli
+              poduzećima stručne financijske, savjetodavne i IT usluge, kako bi se mogli
               posvetiti onome što rade najbolje.
             </p>
             <p className="about__text">
               Brinemo o vašoj financijskoj dokumentaciji, PDV prijavama i godišnjim
-              obračunima s preciznošću i pouzdanošću. Uz to vam pomažemo izgraditi
-              snažnu prisutnost na digitalnim kanalima i proći kroz administrativne
-              procese bez glavobolje.
+              obračunima s preciznošću i pouzdanošću. Uz to vam pomažemo proći kroz
+              administrativne procese bez glavobolje, a izrađujemo i web stranice i
+              aplikacije koje vaše poslovanje čine modernijim.
             </p>
           </Reveal>
 

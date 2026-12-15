@@ -27,7 +27,14 @@ const PATHS = {
       <path d="m16.24 7.76-2.12 6.36-6.36 2.12 2.12-6.36 6.36-2.12Z" />
     </>
   ),
-  arrowRight: <path d="M5 12h14M13 6l6 6-6 6" />,
+  code: (
+    <>
+      <rect x="2" y="3" width="20" height="14" rx="2" />
+      <path d="M8 21h8M12 17v4" />
+      <path d="m9 8-2 2 2 2M15 8l2 2-2 2" />
+    </>
+  ),
+  arrowRight:<path d="M5 12h14M13 6l6 6-6 6" />,
   arrowUpRight: <path d="M7 17 17 7M8 7h9v9" />,
   check: <path d="M20 6 9 17l-5-5" />,
   plus: <path d="M12 5v14M5 12h14" />,

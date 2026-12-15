@@ -71,7 +71,9 @@
   top: calc(var(--nav-h) + 32px);
   border-radius: var(--r-xl);
   overflow: hidden;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 4 / 5;
+  max-height: calc(100vh - var(--nav-h) - 64px);
+  width: 100%;
 }
 .sp-block__media img { width: 100%; height: 100%; object-fit: cover; }
 .sp-block__badge {
@@ -150,7 +152,7 @@
 @media (max-width: 860px) {
   .sp-block__inner { grid-template-columns: 1fr; }
   .sp-block__inner.is-reverse .sp-block__media { order: 0; }
-  .sp-block__media { position: relative; top: 0; }
+  .sp-block__media { position: relative; top: 0; aspect-ratio: 1 / 1; max-height: none; }
 }
 @media (max-width: 520px) {
   .sp-index { grid-template-columns: 1fr; }

@@ -15,8 +15,8 @@ function PageHero() {
           Četiri usluge. <em>Jedan partner.</em>
         </h1>
         <p className="sp-hero__lead enter" style={{ '--delay': '180ms' }}>
-          Sve što vaša firma treba za rast, od preciznog računovodstva do snažne
-          digitalne prisutnosti.
+          Sve što vaša firma treba za rast, od preciznog računovodstva do web
+          stranica i aplikacija.
         </p>
 
         <nav className="sp-index enter" style={{ '--delay': '280ms' }} aria-label="Popis usluga">
@@ -40,7 +40,14 @@ function ServiceBlock({ service, index }) {
     <section id={service.id} className="sp-block" aria-labelledby={`${service.id}-title`}>
       <div className={`container sp-block__inner${reverse ? ' is-reverse' : ''}`}>
         <Reveal className="sp-block__media">
-          <img src={service.image} alt={service.imageAlt} loading="lazy" width="1200" height="900" />
+          <img
+            src={service.image}
+            alt={service.imageAlt}
+            loading="lazy"
+            width="1200"
+            height="1600"
+            style={service.imagePosition ? { objectPosition: service.imagePosition } : undefined}
+          />
           <span className="sp-block__badge">{service.number}</span>
         </Reveal>
 

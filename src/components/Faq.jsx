@@ -6,7 +6,7 @@ import './Faq.css'
 const FAQS = [
   {
     q: 'Radite li s obrtima ili samo s tvrtkama?',
-    a: 'Radimo s obrtima, j.d.o.o. i d.o.o. tvrtkama, od poduzetnika koji tek kreću do etabliranih malih i srednjih poduzeća.',
+    a: 'Radimo s obrtima, j.d.o.o. i d.o.o. tvrtkama, od poduzetnika koji tek kreću do postojećih malih i srednjih poduzeća.',
   },
   {
     q: 'Kako izgleda prelazak od postojećeg knjigovođe?',

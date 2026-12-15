@@ -14,7 +14,7 @@ export default function Footer() {
               <img src="/logo_transparent.png" alt="" width="96" height="96" />
             </Link>
             <p className="footer__tagline">
-              Knjigovodstvo, savjetovanje i digitalna prisutnost za male i srednje
+              Knjigovodstvo, savjetovanje i IT usluge za male i srednje
               poduzetnike.
             </p>
           </div>

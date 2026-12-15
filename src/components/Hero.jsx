@@ -21,7 +21,7 @@ export default function Hero() {
 
         <div className="hero__bottom enter" style={{ '--delay': '300ms' }}>
           <p className="hero__lead">
-            Knjigovodstvo, osnivanje firme, poslovno savjetovanje i društvene mreže,
+            Knjigovodstvo, poslovno savjetovanje, osnivanje firme i IT usluge,
             sve na jednom mjestu. Bez stresa oko rokova, propisa i papirologije.
           </p>
           <div className="hero__actions">
