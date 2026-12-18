@@ -2,7 +2,7 @@
 
 /* Flex-wrap so an incomplete last row stays centred */
 .clients__grid {
-  --cols: 7;
+  --cols: 4;
   --gap: 14px;
   display: flex;
   flex-wrap: wrap;
@@ -33,7 +33,7 @@
 }
 .clients__logo--badge { max-height: 72px; border-radius: 6px; }
 .clients__logo--tall { max-height: 84px; }
-.clients__logo--mark { max-height: 46px; }
+.clients__logo--mark { max-height: 56px; }
 
 @media (max-width: 1020px) {
   .clients__grid { --cols: 4; }

@@ -5,6 +5,7 @@ const CLIENTS = [
   { name: 'Salzer', src: '/images/klijenti/salzer.png', w: 334, h: 86 },
   { name: 'Rora Natura', src: '/images/klijenti/rora-natura.png', w: 480, h: 125 },
   { name: 'UTZ, Um. Tijelo. Zdravlje.', src: '/images/klijenti/utz.png', w: 480, h: 159 },
+  { name: 'Indestructible', src: '/images/klijenti/indestructible.png', w: 461, h: 71 },
   { name: 'Pallas Athena, HR Consulting & Conferences', src: '/images/klijenti/pallas-athena.png', w: 480, h: 298, badge: true },
   { name: 'XY Sales', src: '/images/klijenti/xy-sales.png', w: 480, h: 378, mark: true },
   { name: 'Bioeliksir Europa', src: '/images/klijenti/bioeliksir.png', w: 250, h: 50 },
