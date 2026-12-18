@@ -33,7 +33,7 @@ export default function Process() {
             </h2>
           </div>
           <p className="section-head__lead">
-            Prelazak k nama je jednostavan. Četiri koraka i vaše poslovanje je u
+            Prelazak kod nas je jednostavan. Četiri koraka i vaše poslovanje je u
             sigurnim rukama.
           </p>
         </Reveal>
